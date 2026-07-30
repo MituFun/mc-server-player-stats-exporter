@@ -2,7 +2,7 @@
 
 **独立读取服务器存档统计数据，一键生成可视化 HTML 报告。**
 
-
+[演示网站](https://yuxincraft.mitufun.top/stats.html)
 
 ## 🎯 项目简介
 
